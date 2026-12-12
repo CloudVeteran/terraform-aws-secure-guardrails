@@ -17,7 +17,7 @@ Provide engineering teams with a reusable Terraform module (`modules/secure-stor
 
 ## Documented Checkov Tuning (`.checkov.yml`)
 
-To keep CI signal high and avoid alert fatigue, four checks are explicitly documented and scoped:
+To keep CI signal high and avoid alert fatigue, five checks are explicitly documented and scoped:
 
 - `CKV_AWS_18` (inline on `aws_s3_bucket.logs` only): Log destination buckets do not log to themselves to avoid infinite recursion.
 - `CKV_AWS_145`: Baseline module uses free SSE-S3 (`AES256`); regulated production tiers can swap in a customer-managed KMS key.
