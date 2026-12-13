@@ -2,6 +2,8 @@
 
 A reusable Terraform module and CI guardrail gate that delivers hardened AWS S3 storage (block public access, encryption at rest and in transit, versioning, lifecycle rules, and dedicated access logging) alongside a locked-down VPC security group with plan-time CIDR validation.
 
+![Secure-by-default AWS Terraform Guardrails CI run log and enforced controls summary](docs/guardrails-overview.jpg)
+
 ## Repository Layout
 
 - `modules/secure-storage-and-network/`: Reusable Terraform module enforcing S3 and security group defaults.
